@@ -1,0 +1,33 @@
+{
+  "allow": {
+    "drizzle-kit": [
+      "0.31.8"
+    ],
+    "tsx": [
+      "4.21.0"
+    ],
+    "esbuild": [
+      "0.18.20",
+      "0.25.12",
+      "0.27.2"
+    ],
+    "typescript": [
+      "5.9.3"
+    ],
+    "@mapbox/node-pre-gyp": [
+      "1.0.11"
+    ],
+    "@esbuild-kit/core-utils": [
+      "3.3.2"
+    ],
+    "esbuild-register": [
+      "3.6.0"
+    ],
+    "fsevents": [
+      "2.3.3"
+    ],
+    "router": [
+      "2.2.0"
+    ]
+  }
+}
