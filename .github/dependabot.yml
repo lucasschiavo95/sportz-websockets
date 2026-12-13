@@ -5,3 +5,5 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 3 # espera 3 dias após a publicação, igual ao min-age do npm-guard
