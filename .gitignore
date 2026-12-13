@@ -139,3 +139,7 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# APM Insight: a chave fica no .env (APMINSIGHT_LICENSE_KEY), nunca no repositório
+apminsightnode.json
+apminsightdata/

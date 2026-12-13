@@ -154,6 +154,11 @@ API_URL="http://localhost:8000"
 BROADCAST="1"
 DELAY_MS="250"
 MATCH_COUNT="0"
+
+# APM Insight (Site24x7)
+APMINSIGHT_LICENSE_KEY=""
+APMINSIGHT_APP_NAME="sportz"
+APMINSIGHT_APP_PORT="8000"
 ```
 
 Replace the placeholder values with your real credentials. You can get these by signing up at: [**Example**](https://jsm.dev/example).
