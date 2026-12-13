@@ -1,3 +1,5 @@
+// O .env é carregado antes do agente do APM Insight: sem o apminsightnode.json, ele lê a chave das variáveis APMINSIGHT_*.
+import "dotenv/config";
 import AgentAPI from "apminsight";
 AgentAPI.config();
 
