@@ -19,7 +19,7 @@
   "dependencies": {
     "@arcjet/inspect": "^1.17.0",
     "@arcjet/node": "^1.0.0-beta.17",
-    "apminsight": "^5.7.1",
+    "apminsight": "^5.7.2",
     "dotenv": "^18.0.10",
     "drizzle-orm": "^0.45.4",
     "express": "^5.2.1",
